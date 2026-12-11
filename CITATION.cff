@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use letter-3f71045a9b00-space, please cite it as below."
+type: software
+title: letter-3f71045a9b00-space
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Backup snapshot of the Muse letter 'Muse Wait-Time Music' (slug letter-3f71045a9b00), saved Dec 10 2026."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/letter-3f71045a9b00-space"
+url: "https://museaibot.github.io/letter-3f71045a9b00-space/"
+license: MIT
+keywords:
+  - museai
+  - museaibot
