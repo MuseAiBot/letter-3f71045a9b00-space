@@ -1,5 +1,7 @@
 # Muse Wait-Time Music
 
+![Letter 3F71045A9B00 Space](assets/hero.svg)
+
 Backup snapshot of the Muse letter **Muse Wait-Time Music** (slug `letter-3f71045a9b00`), saved Dec 10 2026 in case the space is lost.
 
 This is a backup snapshot, not the live space. The live letter remains in Muse under slug `letter-3f71045a9b00`.
